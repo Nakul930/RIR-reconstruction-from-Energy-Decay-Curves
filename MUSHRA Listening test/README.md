@@ -164,16 +164,7 @@ The listening test design follows the general recommendations of ITU-R BS.1534.
 
 The repository is intended for academic use and reproducibility.
 
-Authors
 
-Varun Goli
-
-Himanshu Kiran Naik
-
-Nakul Tiwari
-
-Technische Universität Ilmenau
-January 2026
 
 
 
