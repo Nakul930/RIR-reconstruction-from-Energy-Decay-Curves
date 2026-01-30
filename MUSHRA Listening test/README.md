@@ -1,17 +1,12 @@
 Room Impulse Response Reconstruction from Energy Decay Curves
 
 This repository contains the implementation, evaluation, and perceptual validation framework for the project
-“Room Impulse Response (RIR) Reconstruction from Energy Decay Curves (EDCs)”.
+Room Impulse Response (RIR) Reconstruction from Energy Decay Curves (EDCs).
 
-The goal of this work is to reconstruct perceptually plausible room impulse responses from energy decay curves using two complementary approaches:
-
-A signal-processing–based stochastic reconstruction method.
-
-A neural network–based reconstruction method.
-
-Both approaches are evaluated using objective signal-level metrics and a custom offline MUSHRA-style listening test.
+The objective of this work is to reconstruct perceptually plausible room impulse responses from energy decay curves using both signal-processing–based and neural network–based approaches.
 
 Repository Structure
+```
 .
 ├── mushra_gui.py
 ├── mushra_results.csv
@@ -20,38 +15,7 @@ Repository Structure
 ├── output_mushra_room2/
 ├── stimuli/
 └── README.md
-
-Description of Contents
-
-mushra_gui.py
-Python implementation of a custom offline MUSHRA-style listening test interface.
-The GUI hides system identities from listeners, presents a visible reference and a hidden reference, and stores listener ratings automatically in CSV format.
-
-mushra_results.csv
-CSV file containing listener ratings from the MUSHRA test. Each row corresponds to one listener, and each column corresponds to one stimulus condition.
-
-output_mushra/
-Directory containing convolved audio stimuli used for listening tests.
-
-output_mushra_room1/
-Stimuli for Room 1, including:
-
-Reference
-
-Hidden reference
-
-Anchor
-
-Statistical reconstruction
-
-Neural reconstruction
-
-output_mushra_room2/
-Same structure as Room 1, but generated using the acoustic characteristics of Room 2.
-
-stimuli/
-Dry audio signals (speech and music) used for convolution with reconstructed RIRs.
-
+```
 Methodology Overview
 Energy Decay Curve Extraction
 
@@ -61,22 +25,28 @@ Noise-floor compensation is applied to prevent infinite decay tails, and all EDC
 RIR Reconstruction Methods
 Stochastic Reconstruction
 
-The stochastic approach reconstructs the fine structure of the RIR by modulating a deterministic decay envelope with controlled random carriers. The implemented variants include:
+The stochastic approach reconstructs the RIR fine structure by modulating the deterministic decay envelope with controlled random carriers. The implemented variants include:
 
 Random Sign-Sticky modulation
 
 Velvet noise
 
-A hybrid method combining deterministic direct sound, sparse early reflections, and spectrally shaped late reverberation
+Hybrid reconstruction combining:
+
+Deterministic direct sound
+
+Sparse early reflections
+
+Spectrally shaped late reverberation
 
 Neural Reconstruction
 
 The neural approach uses a physics-informed conditional generative adversarial network (cGAN).
 The EDC is used as a conditioning signal, and the generator output is explicitly constrained by the decay envelope to preserve physical consistency.
 
-Perceptual Evaluation (MUSHRA-Style Test)
+Perceptual Evaluation (MUSHRA-Style Listening Test)
 
-A custom offline MUSHRA-style listening test was implemented instead of using WebMUSHRA.
+A custom offline MUSHRA-style listening test was implemented instead of WebMUSHRA.
 
 Test Design
 
@@ -92,17 +62,19 @@ Neural reconstruction
 
 Listeners rated the basic audio similarity of each stimulus relative to the reference on a scale from 0 to 100.
 
-Implementation
+Implementation Details
 
-Graphical interface implemented in Python using Tkinter
+The listening test was implemented using Python and a graphical user interface.
+```
+python mushra_gui.py
+```
+GUI built using Tkinter
 
 Audio playback handled using sounddevice
 
-Listener ratings stored automatically in CSV format
+Ratings stored automatically in CSV format
 
-System identities hidden from listeners; only the reference label is visible
-
-Separate listening tests were conducted for Room 1 and Room 2.
+System identities are hidden from listeners; only the reference label is visible.
 
 Evaluation Metrics
 Objective Metrics
@@ -121,13 +93,12 @@ Mean MUSHRA score
 
 Standard deviation across listeners
 
-Comparison between reference, hidden reference, anchor, stochastic method, and neural method
+Separate analysis for Room 1 and Room 2
 
 Requirements
 
 The project was developed using Python 3.8 or later.
-Required Python packages include:
-
+``` 
 numpy
 scipy
 soundfile
@@ -136,33 +107,35 @@ pandas
 librosa
 matplotlib
 tkinter
-
+```
 Running the MUSHRA Test
 
-Ensure that the convolved audio stimuli are present in:
-
+Ensure the convolved audio stimuli exist in: 
+```
 output_mushra_room1/
-
 output_mushra_room2/
 
-Run the listening test interface:
+```
+Run the GUI:
+```
+python mushra_gui.py 
+```
+Enter a listener ID and rate all stimuli.
 
-python mushra_gui.py
-
-
-Enter a listener ID and rate all presented stimuli.
-
-Results will be appended automatically to mushra_results.csv.
-
+Results are appended automatically to:
+```
+mushra_results.csv
+```
 Notes
 
-No personal or identifiable listener data is stored.
+No personally identifiable listener information is stored.
 
 Listener identities are anonymized.
 
-The listening test design follows the general recommendations of ITU-R BS.1534.
+The listening test follows the general recommendations of ITU-R BS.1534.
 
-The repository is intended for academic use and reproducibility.
+Intended for academic and reproducible research use
+
 
 
 
