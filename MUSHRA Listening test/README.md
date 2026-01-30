@@ -5,7 +5,7 @@ Room Impulse Response (RIR) Reconstruction from Energy Decay Curves (EDCs).
 
 The objective of this work is to reconstruct perceptually plausible room impulse responses from energy decay curves using both signal-processing–based and neural network–based approaches.
 
-Repository Structure
+1)Repository Structure
 ```
 .
 ├── mushra_gui.py
@@ -16,13 +16,13 @@ Repository Structure
 ├── stimuli/
 └── README.md
 ```
-Methodology Overview
+2)Methodology Overview
 Energy Decay Curve Extraction
 
 Energy decay curves are computed from measured or simulated RIRs using backward Schroeder integration.
 Noise-floor compensation is applied to prevent infinite decay tails, and all EDCs are normalized before reconstruction.
 
-RIR Reconstruction Methods
+3)RIR Reconstruction Methods
 Stochastic Reconstruction
 
 The stochastic approach reconstructs the RIR fine structure by modulating the deterministic decay envelope with controlled random carriers. The implemented variants include:
@@ -31,7 +31,7 @@ Random Sign-Sticky modulation
 
 Velvet noise
 
-Hybrid reconstruction combining:
+4)Hybrid reconstruction combining:
 
 Deterministic direct sound
 
@@ -44,7 +44,7 @@ Neural Reconstruction
 The neural approach uses a physics-informed conditional generative adversarial network (cGAN).
 The EDC is used as a conditioning signal, and the generator output is explicitly constrained by the decay envelope to preserve physical consistency.
 
-Perceptual Evaluation (MUSHRA-Style Listening Test)
+5)Perceptual Evaluation (MUSHRA-Style Listening Test)
 
 A custom offline MUSHRA-style listening test was implemented instead of WebMUSHRA.
 
@@ -62,7 +62,7 @@ Neural reconstruction
 
 Listeners rated the basic audio similarity of each stimulus relative to the reference on a scale from 0 to 100.
 
-Implementation Details
+6)Implementation Details
 
 The listening test was implemented using Python and a graphical user interface.
 ```
@@ -95,7 +95,7 @@ Standard deviation across listeners
 
 Separate analysis for Room 1 and Room 2
 
-Requirements
+7)Requirements
 
 The project was developed using Python 3.8 or later.
 ``` 
@@ -108,7 +108,7 @@ librosa
 matplotlib
 tkinter
 ```
-Running the MUSHRA Test
+8)Running the MUSHRA Test
 
 Ensure the convolved audio stimuli exist in: 
 ```
@@ -126,7 +126,7 @@ Results are appended automatically to:
 ```
 mushra_results.csv
 ```
-Notes
+9)Notes
 
 No personally identifiable listener information is stored.
 
