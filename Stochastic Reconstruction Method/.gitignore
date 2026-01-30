@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Data folders
+data/
+output_edcs_npy_corrected/
+Rooms/
+
+# Output files
+*.wav
+*.png
+*.npy
+
+# IDE settings
+.vscode/
+.idea/
