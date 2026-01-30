@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Data folders (Do not upload the dataset!)
+data/real_rirs_raw/
+data/processed/
+
+# Checkpoints (Too large for git)
+checkpoints/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Output files generated during runtime
+*.wav
+*.png
+*.npy
+
+# OS generated files
+.DS_Store
+Thumbs.db
