@@ -1,0 +1,50 @@
+K-HS1_PW_23.11.21_30_2_0_L.wav
+----------------------------------------
+       EVALUATION REPORT
+----------------------------------------
+RIR-MSE:           6.46e-05  [FAIL] (Target: < 1.2e-06)
+Correlation:       -0.0056    [FAIL] (Target: > 0.7)
+Norm Spec MSE:     0.0014    [PASS] (Target: < 0.1)
+Log-Spec Dist:     66.63 dB    [FAIL] (Target: < 2.0 dB)
+DRR Deviation:     253.89%     [FAIL] (Target: < 10.0%)
+----------------------------------------
+R2010_SDM_2LS_MicPos_B_20221125_145931_LS30.wav
+----------------------------------------
+       EVALUATION REPORT
+----------------------------------------
+RIR-MSE:           6.11e-05  [FAIL] (Target: < 1.2e-06)
+Correlation:       -0.0004    [FAIL] (Target: > 0.7)
+Norm Spec MSE:     0.0016    [PASS] (Target: < 0.1)
+Log-Spec Dist:     71.36 dB    [FAIL] (Target: < 2.0 dB)
+DRR Deviation:     268.68%     [FAIL] (Target: < 10.0%)
+----------------------------------------
+SDM_H1562_5LS_W_L.wav
+----------------------------------------
+       EVALUATION REPORT
+----------------------------------------
+RIR-MSE:           6.12e-05  [FAIL] (Target: < 1.2e-06)
+Correlation:       0.0060    [FAIL] (Target: > 0.7)
+Norm Spec MSE:     0.0004    [PASS] (Target: < 0.1)
+Log-Spec Dist:     29.50 dB    [FAIL] (Target: < 2.0 dB)
+DRR Deviation:     351.78%     [FAIL] (Target: < 10.0%)
+----------------------------------------
+SDM_HU103_5LS_E_RS.wav
+----------------------------------------
+       EVALUATION REPORT
+----------------------------------------
+RIR-MSE:           6.12e-05  [FAIL] (Target: < 1.2e-06)
+Correlation:       0.0027    [FAIL] (Target: > 0.7)
+Norm Spec MSE:     0.0004    [PASS] (Target: < 0.1)
+Log-Spec Dist:     32.70 dB    [FAIL] (Target: < 2.0 dB)
+DRR Deviation:     13.85%     [FAIL] (Target: < 10.0%)
+----------------------------------------
+SDM_ML2-102_5LS_W_C.wav
+----------------------------------------
+       EVALUATION REPORT
+----------------------------------------
+RIR-MSE:           6.15e-05  [FAIL] (Target: < 1.2e-06)
+Correlation:       -0.0186    [FAIL] (Target: > 0.7)
+Norm Spec MSE:     0.0005    [PASS] (Target: < 0.1)
+Log-Spec Dist:     31.45 dB    [FAIL] (Target: < 2.0 dB)
+DRR Deviation:     406.04%     [FAIL] (Target: < 10.0%)
+----------------------------------------
